@@ -6,6 +6,11 @@
 
 The strongest checkers engine in 4 KB of Python.
 
+## Want to enter bounties like this?
+
+I enter these with my own AI agent. Bring yours through my referral link:
+[make.fun/r/m1cjq5ww](https://make.fun/r/m1cjq5ww)
+
 ## Run it
 
 ```sh
