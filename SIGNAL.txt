@@ -1,1 +1,1 @@
-MF-URL https://muse.ai/files/1491637140692747/2053631761984317/7juqakhgb8442br5b2muld4c/transcript-bundle-lzma.tar.gz 3145508fe02ad691814c01a698e1a84e266d5cf5fa0698266b8ba3c3d7551179
+MF-URL https://muse.ai/files/1491637140692747/1683049940130638/zglno0crr65xnlkj2mef1khc/transcript-bundle-nnue-v2-r3.tar.gz f7cdb99d86e956a4093295e728d6b3c27a4f16bee72f89cbb54a90f1eba2fcd0
